@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.output/
+.vercel/
+.grok/
+.node_modules.lock
+*.log
+.env
+.env.*
+.DS_Store
+attachments/
+screenshots/
+.project_id
